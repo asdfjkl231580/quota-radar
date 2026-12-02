@@ -1,6 +1,27 @@
 {
- "updatedAt": "2026-11-28T01:30:41.475Z",
+ "updatedAt": "2026-12-02T01:30:42.945Z",
  "events": [
+  {
+   "id": "2127647342405054646",
+   "provider": "codex",
+   "account": "@thsottiaux",
+   "sourceUrl": "https://x.com/thsottiaux/status/2127647342405054646",
+   "announcedAt": "2026-12-01T06:13:50.000Z",
+   "textEn": "Global reset tomorrow around 4pm PST. We're so back",
+   "kind": "teaser",
+   "extraLinks": [],
+   "zh": "官方宣布即将重置（生效时间未公布）",
+   "detail": "",
+   "scope": "待核实",
+   "verified": true,
+   "verifiedBy": "自动：codex-resets 线索 + 原帖核验",
+   "verifiedAt": "2026-12-02",
+   "confidence": "auto",
+   "pendingReset": true,
+   "expectedAt": "2026-12-02T00:00:00.000Z",
+   "expectedPrecision": "time",
+   "expectedFrom": "official"
+  },
   {
    "id": "2125853628250599730",
    "provider": "codex",
