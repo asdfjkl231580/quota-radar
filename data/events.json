@@ -1,6 +1,23 @@
 {
- "updatedAt": "2026-12-03T01:30:42.931Z",
+ "updatedAt": "2026-12-04T01:30:48.127Z",
  "events": [
+  {
+   "id": "2128395632465576043",
+   "provider": "codex",
+   "account": "@thsottiaux",
+   "sourceUrl": "https://x.com/thsottiaux/status/2128395632465576043",
+   "announcedAt": "2026-12-03T07:47:17.000Z",
+   "textEn": "My dot just confirmed that the reset is done",
+   "kind": "reset",
+   "extraLinks": [],
+   "zh": "官方宣布重置（适用范围见原帖，中文待整理）",
+   "detail": "",
+   "scope": "待核实",
+   "verified": true,
+   "verifiedBy": "自动：whenreset 线索 + 原帖核验",
+   "verifiedAt": "2026-12-04",
+   "confidence": "auto"
+  },
   {
    "id": "2127987172976529572",
    "provider": "codex",
@@ -8,20 +25,27 @@
    "sourceUrl": "https://x.com/thsottiaux/status/2127987172976529572",
    "announcedAt": "2026-12-02T04:44:12.000Z",
    "textEn": "Took a while longer to propagate, but all done. Tomorrow, we reset again. Will just say that it will by by EOD and not a specific time to give a little more flexibility.",
-   "kind": "teaser",
+   "kind": "reset",
    "extraLinks": [],
-   "zh": "官方宣布即将重置（生效时间未公布）",
+   "zh": "官方宣布即将重置（按官方预告时间计）",
    "detail": "",
    "scope": "待核实",
    "verified": true,
    "verifiedBy": "自动：whenreset 线索 + 原帖核验",
    "verifiedAt": "2026-12-03",
    "confidence": "auto",
-   "pendingReset": true,
+   "pendingReset": false,
    "expectedAt": "2026-12-02T08:00:00.000Z",
    "expectedUntil": "2026-12-03T08:00:00.000Z",
    "expectedPrecision": "day",
-   "expectedFrom": "official"
+   "expectedFrom": "official",
+   "effectiveAt": "2026-12-02T08:00:00.000Z",
+   "promotedAt": "2026-12-04T01:30:48.127Z",
+   "effectiveEvidence": {
+    "type": "scheduled",
+    "at": "2026-12-02T08:00:00.000Z",
+    "url": "https://x.com/thsottiaux/status/2127987172976529572"
+   }
   },
   {
    "id": "2127647342405054646",
