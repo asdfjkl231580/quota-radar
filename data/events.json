@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T01:30:48.127Z",
+ "updatedAt": "2026-12-07T01:30:42.740Z",
  "events": [
   {
    "id": "2128395632465576043",
@@ -55,8 +55,10 @@
    "announcedAt": "2026-12-01T06:13:50.000Z",
    "textEn": "Global reset tomorrow around 4pm PST. We're so back",
    "kind": "reset",
-   "extraLinks": [],
-   "zh": "官方宣布即将重置（按官方预告时间计）",
+   "extraLinks": [
+    "https://x.com/thsottiaux/status/2127987172976529572"
+   ],
+   "zh": "官方宣布即将重置（按官方预告时间计）（官方确认生效）",
    "detail": "",
    "scope": "待核实",
    "verified": true,
@@ -67,13 +69,27 @@
    "expectedAt": "2026-12-02T00:00:00.000Z",
    "expectedPrecision": "time",
    "expectedFrom": "official",
-   "effectiveAt": "2026-12-02T00:00:00.000Z",
-   "promotedAt": "2026-12-03T01:30:42.931Z",
+   "effectiveAt": "2026-12-02T04:44:12.000Z",
+   "promotedAt": "2026-12-07T01:30:42.740Z",
    "effectiveEvidence": {
-    "type": "scheduled",
-    "at": "2026-12-02T00:00:00.000Z",
-    "url": "https://x.com/thsottiaux/status/2127647342405054646"
-   }
+    "type": "official",
+    "at": "2026-12-02T04:44:12.000Z",
+    "sourceId": "2127987172976529572",
+    "url": "https://x.com/thsottiaux/status/2127987172976529572"
+   },
+   "corrections": [
+    {
+     "at": "2026-12-07T01:30:42.740Z",
+     "reason": "使用更高优先级的生效证据",
+     "previousEffectiveEvidence": {
+      "type": "scheduled",
+      "at": "2026-12-02T00:00:00.000Z",
+      "url": "https://x.com/thsottiaux/status/2127647342405054646"
+     },
+     "previousEffectiveAt": "2026-12-02T00:00:00.000Z"
+    }
+   ],
+   "confirmedBy": "2127987172976529572"
   },
   {
    "id": "2125853628250599730",
