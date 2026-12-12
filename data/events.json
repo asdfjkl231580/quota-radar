@@ -1,6 +1,27 @@
 {
- "updatedAt": "2026-12-07T01:30:42.740Z",
+ "updatedAt": "2026-12-12T01:30:43.935Z",
  "events": [
+  {
+   "id": "2131494304573215049",
+   "provider": "codex",
+   "account": "@thsottiaux",
+   "sourceUrl": "https://x.com/thsottiaux/status/2131494304573215049",
+   "announcedAt": "2026-12-11T21:00:18.000Z",
+   "textEn": "Fun fact, 3X usage for GPT-6.3 Astra means that the resets hit 3X harder 👀 \n\nAnother fun fact, today is OpenAI's 11th birthday. It's December 11. Tweet went out at 11:11.\n\nTwo reasons to celebrate. Reset lands by 8pm PST. Enjoy.",
+   "kind": "teaser",
+   "extraLinks": [],
+   "zh": "官方宣布即将重置（生效时间未公布）",
+   "detail": "",
+   "scope": "待核实",
+   "verified": true,
+   "verifiedBy": "自动：codex-resets 线索 + 原帖核验",
+   "verifiedAt": "2026-12-12",
+   "confidence": "auto",
+   "pendingReset": true,
+   "expectedAt": "2026-12-12T04:00:00.000Z",
+   "expectedPrecision": "time",
+   "expectedFrom": "official"
+  },
   {
    "id": "2128395632465576043",
    "provider": "codex",
