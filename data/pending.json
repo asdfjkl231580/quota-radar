@@ -719,6 +719,18 @@
    "foundAt": "2026-11-25T01:30:47.342Z",
    "zhDraft": "",
    "guess": "unclear"
+  },
+  {
+   "id": "2131602423676641488",
+   "provider": "codex",
+   "account": "@thsottiaux",
+   "sourceUrl": "https://x.com/thsottiaux/status/2131602423676641488",
+   "announcedAt": "2026-12-12T04:09:55.000Z",
+   "textEn": "Happy GPT-6.3 Astra day. Reset landed.",
+   "via": "whenreset",
+   "foundAt": "2026-12-13T01:30:43.434Z",
+   "zhDraft": "",
+   "guess": "unclear"
   }
  ]
 }
