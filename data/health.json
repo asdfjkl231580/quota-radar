@@ -2,43 +2,43 @@
  "schemaVersion": 1,
  "sources": {
   "lead:didreset:codex": {
-   "lastAttemptAt": "2026-12-16T01:30:41.485Z",
+   "lastAttemptAt": "2026-12-17T01:30:43.650Z",
    "status": "ok",
-   "lastSuccessAt": "2026-12-16T01:30:41.485Z",
+   "lastSuccessAt": "2026-12-17T01:30:43.650Z",
    "lastError": null,
    "items": 30
   },
   "lead:didreset:claude": {
-   "lastAttemptAt": "2026-12-16T01:30:41.485Z",
+   "lastAttemptAt": "2026-12-17T01:30:43.650Z",
    "status": "ok",
-   "lastSuccessAt": "2026-12-16T01:30:41.485Z",
+   "lastSuccessAt": "2026-12-17T01:30:43.650Z",
    "lastError": null,
    "items": 17
   },
   "lead:whenreset:codex": {
-   "lastAttemptAt": "2026-12-16T01:30:41.485Z",
+   "lastAttemptAt": "2026-12-17T01:30:43.650Z",
    "status": "ok",
-   "lastSuccessAt": "2026-12-16T01:30:41.485Z",
+   "lastSuccessAt": "2026-12-17T01:30:43.650Z",
    "lastError": null,
    "items": 20
   },
   "lead:codex-resets:codex": {
-   "lastAttemptAt": "2026-12-16T01:30:41.485Z",
+   "lastAttemptAt": "2026-12-17T01:30:43.650Z",
    "status": "ok",
-   "lastSuccessAt": "2026-12-16T01:30:41.485Z",
+   "lastSuccessAt": "2026-12-17T01:30:43.650Z",
    "lastError": null,
    "items": 30
   },
   "codex-resets:status": {
-   "lastAttemptAt": "2026-12-16T01:30:41.485Z",
+   "lastAttemptAt": "2026-12-17T01:30:43.650Z",
    "status": "ok",
-   "lastSuccessAt": "2026-12-16T01:30:41.485Z",
+   "lastSuccessAt": "2026-12-17T01:30:43.650Z",
    "lastError": null
   },
   "codex-resets:evidence": {
-   "lastAttemptAt": "2026-12-16T01:30:41.485Z",
+   "lastAttemptAt": "2026-12-17T01:30:43.650Z",
    "status": "ok",
-   "lastSuccessAt": "2026-12-16T01:30:41.485Z",
+   "lastSuccessAt": "2026-12-17T01:30:43.650Z",
    "lastError": null,
    "items": 20
   },
@@ -49,16 +49,16 @@
    "lastError": null
   },
   "tikhub:thsottiaux": {
-   "lastAttemptAt": "2026-12-16T01:30:41.485Z",
-   "status": "ok",
+   "lastAttemptAt": "2026-12-17T01:30:43.650Z",
+   "status": "error",
    "lastSuccessAt": "2026-12-16T01:30:41.485Z",
-   "lastError": null,
+   "lastError": "HTTP 400",
    "items": 16
   },
   "tikhub:ClaudeDevs": {
-   "lastAttemptAt": "2026-12-16T01:30:41.485Z",
+   "lastAttemptAt": "2026-12-17T01:30:43.650Z",
    "status": "ok",
-   "lastSuccessAt": "2026-12-16T01:30:41.485Z",
+   "lastSuccessAt": "2026-12-17T01:30:43.650Z",
    "lastError": null,
    "items": 6
   },
@@ -201,9 +201,9 @@
    "lastError": null
   },
   "tikhub:replies:thsottiaux": {
-   "lastAttemptAt": "2026-12-16T01:30:41.485Z",
+   "lastAttemptAt": "2026-12-17T01:30:43.650Z",
    "status": "ok",
-   "lastSuccessAt": "2026-12-16T01:30:41.485Z",
+   "lastSuccessAt": "2026-12-17T01:30:43.650Z",
    "lastError": null,
    "items": 39
   },
@@ -502,7 +502,7 @@
    "lastError": null
   }
  },
- "lastAttemptAt": "2026-12-16T01:30:41.485Z",
- "status": "ok",
- "lastSuccessAt": "2026-12-16T01:30:41.485Z"
+ "lastAttemptAt": "2026-12-17T01:30:43.650Z",
+ "status": "degraded",
+ "lastSuccessAt": "2026-12-17T01:30:43.650Z"
 }
