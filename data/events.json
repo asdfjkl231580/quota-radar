@@ -1,6 +1,27 @@
 {
- "updatedAt": "2026-12-13T01:30:43.434Z",
+ "updatedAt": "2026-12-20T01:30:49.810Z",
  "events": [
+  {
+   "id": "2134162240869916889",
+   "provider": "codex",
+   "account": "@thsottiaux",
+   "sourceUrl": "https://x.com/thsottiaux/status/2134162240869916889",
+   "announcedAt": "2026-12-19T05:41:43.000Z",
+   "textEn": "OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra.",
+   "kind": "teaser",
+   "extraLinks": [],
+   "zh": "官方宣布即将重置（生效时间未公布）",
+   "detail": "",
+   "scope": "待核实",
+   "verified": true,
+   "verifiedBy": "自动：tikhub 线索 + 原帖核验",
+   "verifiedAt": "2026-12-20",
+   "confidence": "auto",
+   "pendingReset": true,
+   "expectedAt": "2026-12-20T00:00:00.000Z",
+   "expectedPrecision": "time",
+   "expectedFrom": "official"
+  },
   {
    "id": "2131494304573215049",
    "provider": "codex",
