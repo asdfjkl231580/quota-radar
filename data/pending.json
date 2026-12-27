@@ -755,6 +755,30 @@
    "foundAt": "2026-12-24T01:30:47.868Z",
    "zhDraft": "",
    "guess": "unclear"
+  },
+  {
+   "id": "2136995593327456383",
+   "provider": "codex",
+   "account": "@thsottiaux",
+   "sourceUrl": "https://x.com/thsottiaux/status/2136995593327456383",
+   "announcedAt": "2026-12-27T01:20:27.000Z",
+   "textEn": "@YvonneL_YL Was stuck, got through",
+   "via": "whenreset",
+   "foundAt": "2026-12-27T01:30:48.739Z",
+   "zhDraft": "",
+   "guess": "unclear"
+  },
+  {
+   "id": "2136995950824673692",
+   "provider": "codex",
+   "account": "@thsottiaux",
+   "sourceUrl": "https://x.com/thsottiaux/status/2136995950824673692",
+   "announcedAt": "2026-12-27T01:21:52.000Z",
+   "textEn": "Plus reset got a bit stuck, but done now. Tomorrow there is another one to celebrate the holidays. Lands by 4pm PST.",
+   "via": "codex-resets",
+   "foundAt": "2026-12-27T01:30:48.739Z",
+   "zhDraft": "",
+   "guess": "unclear"
   }
  ]
 }
