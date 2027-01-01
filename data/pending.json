@@ -827,6 +827,18 @@
    "foundAt": "2026-12-31T01:30:45.304Z",
    "zhDraft": "",
    "guess": "unclear"
+  },
+  {
+   "id": "2138805081932001443",
+   "provider": "codex",
+   "account": "@thsottiaux",
+   "sourceUrl": "https://x.com/thsottiaux/status/2138805081932001443",
+   "announcedAt": "2027-01-01T01:10:43.000Z",
+   "textEn": "Happy new year to everyone in Europe and Asia. And soon to the rest of the world. Here is to an amazing 2027 ahead of us. Enjoy a full usage reset to start the year in style.",
+   "via": "whenreset",
+   "foundAt": "2027-01-01T01:30:51.171Z",
+   "zhDraft": "",
+   "guess": "unclear"
   }
  ]
 }
